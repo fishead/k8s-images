@@ -1,3 +1,5 @@
+
+
 <img src="https://www.docker.com/sites/default/files/vertical.png" style="width: 100px" />
 <img src="https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png" style="width: 100px; margin-left: 20px;" />
 
@@ -16,6 +18,7 @@
 ```shell
 ./gen-dockerfiles.py
 ```
+Generated `Dockerfile` files are written to `./<image-url-with-slashes-replaced-by-dots>/<tag>/Dockerfile`.
 
 ## (optional) How to copy image with Docker Hub Automated build service
 1. Edit variables on top of gen-automated-build-on-docker-hub python script
